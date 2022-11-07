@@ -26,25 +26,16 @@ In Satoshi Nakamoto's original essay, the phrases "block" and "chain" were emplo
 ##  _2.2 Structure and Design_
 ***
 A decentralized, distributed, and open digital ledger called a blockchain is used to track transactions among numerous computers. Therefore, unless all subsequent blocks have changed and the network has been comprehended, the record cannot be modified retrospectively. Participants can now audit and verify transactions on a budget thanks to this.Using a distributed timestamp server and peer-to-peer network, a blockchain database is independently controlled. They are supported by widespread cooperation that is motivated by shared self-interest. The end result is a solid workflow where participants' concern over data security is barely noticeable. The unlimited replication property of a digital asset is eliminated by the use of a blockchain. It resolves the long-standing issue of double spending by confirming that each unit value is passed just once.Blockchains have been referred to as a protocol for value exchange. Compared to conventional systems, this blockchain-based value exchange is more expedient, secure, and affordable. Because a blockchain offers a record that necessitates offer and acceptance, it can allocate property rights.> 
-> Blocks
+###  Blocks
 ***
 Stacks of legitimate transactions that have been hashed and encoded into Merkle trees are stored in blocks. Each block in the blockchain combines the cryptographic hash function of the previous block. Blocks joined together create a chain. By going back to the first starting block, this iterative procedure checks the consistency of the prior block. Sometimes distinct blocks can be generated simultaneously, leading to the formation of a temporary fork. Any blockchain contains a special method for scoring many versions of the history so that one with a better value can be chosen over the others in addition to a secure hash-based date.
-> Block Time
+###  Block Time
 ***
 The length of time it typically takes for the network to create a new block on the blockchain is known as the block time. On some blockchains, a new block is generated every five seconds. When the block is finished, the data it contains can be verified. Shorter block times result in speedier transactions since in the world of cryptocurrencies, this actually occurs when money is transferred. While bitcoin's block time is 10 minutes, Ethereum's is set at 14 to 15 seconds.
-> Hard Forks
+### Hard Forks
 ***
 A hard fork is a rule modification, and software that has been approved in accordance with the previous rules will consider blocks created in accordance with the new rules to be invalid. A hard fork necessitates software upgrades on all nodes that will operate under the new rules.
 If some nodes keep using the outdated software while other nodes are utilizing the updated software, a split may happen. As an illustration, Ethereum underwent a hard fork in order to "integrate" investors in The DAO, which had been compromised by a hacker who used a flaw in its code. A split between the Ethereum and Ethereum Classic chains was the outcome of this fork. The hard fork that would result in a return of blockchain records was proposed to the Nxt community in 2014, and they were requested to evaluate it.After discussions and ransom payments, the hard fork offer was refused, and some of the money was eventually obtained.The majority of nodes running the new software could also revert to the previous set of regulations in order to prevent a permanent split, as happened with the March 12, 2013, Bitcoin split.
-
-
-
-
-
-
-
-
-
 
 
 
